@@ -18,7 +18,7 @@ const Counter = () => {
   return (
     <div className="counter-container">
       <div className="counter-card">
-        <h1 className="counter-title">React Persistent Counter</h1>
+        <h1 className="counter-title">React Counter</h1>
 
         <div className="counter-display">{count}</div>
 
