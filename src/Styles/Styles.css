@@ -1,0 +1,94 @@
+/* Center everything on the screen */
+.counter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* Card layout for the counter */
+.counter-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.counter-title {
+  color: #1f2937;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Big, bold display for the count */
+.counter-display {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #2563eb;
+  margin: 1.5rem 0;
+  transition: transform 0.1s ease;
+}
+
+/* Button Layout */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+/* Base button styles */
+.btn {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Specific button colors */
+.btn-decrement {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn-decrement:hover {
+  background-color: #dc2626;
+}
+
+.btn-increment {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-increment:hover {
+  background-color: #059669;
+}
+
+.btn-reset {
+  background-color: #6b7280;
+  color: white;
+}
+
+.btn-reset:hover {
+  background-color: #4b5563;
+}
+
+.counter-note {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin: 0;
+}

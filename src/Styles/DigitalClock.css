@@ -1,0 +1,44 @@
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 40vh;
+  background-color: #0f172a; /* Dark sleek background */
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+.clock-card {
+  background: #1e293b;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  border: 1px solid #334155;
+  width: 100%;
+  max-width: 350px;
+}
+
+.clock-title {
+  color: #94a3b8;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.clock-display {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 3rem;
+  font-weight: bold;
+  color: #38bdf8; /* Cyan glow effect */
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+  margin-bottom: 0.5rem;
+}
+
+.clock-date {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin: 0;
+}

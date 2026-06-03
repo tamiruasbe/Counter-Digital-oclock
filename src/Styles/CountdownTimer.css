@@ -1,0 +1,92 @@
+.timer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 40vh;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.timer-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #e2e8f0;
+}
+
+.timer-title {
+  color: #475569;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.timer-display {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 1rem 0;
+  font-variant-numeric: tabular-nums; /* Prevents numbers from jumping around */
+}
+
+.timer-finished {
+  color: #ef4444;
+  animation: blink 1s infinite;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.timer-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1;
+}
+
+.timer-btn:disabled {
+  background-color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.btn-start {
+  background-color: #2563eb;
+  color: white;
+}
+.btn-start:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.btn-pause {
+  background-color: #eab308;
+  color: white;
+}
+.btn-pause:hover {
+  background-color: #ca8a04;
+}
+
+.btn-reset-timer {
+  background-color: #64748b;
+  color: white;
+}
+.btn-reset-timer:hover {
+  background-color: #475569;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.5;
+  }
+}
